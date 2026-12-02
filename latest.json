@@ -1,5 +1,7 @@
 {
-  "versao": "0.28.3",
-  "pacote": "pacotes/es-nfse-0.28.3.zip",
-  "publicadoEm": "2026-12-02T16:44:33Z"
+  "versao": "0.28.4",
+  "pacote": "pacotes/es-nfse-0.28.4.zip",
+  "sha256": "40b3f487d0e00b74bbfb294dc9bbd0a9621566bd1adc943126cf541fdc9f7bb5",
+  "assinatura": "r47jp/ANf3HPmQwWW70mkoZ2Dperuo10G9G7xXTU0jWVaml0JBuXVbEEHNTNohFc8X2G0dVQFCChlWhPmm1lBw==",
+  "publicadoEm": "2026-12-02T16:49:54.555Z"
 }
