@@ -1,7 +1,7 @@
 {
-  "versao": "0.32.1",
-  "pacote": "pacotes/es-nfse-0.32.1.zip",
-  "sha256": "b4e31bcffb05d81390561ef77a99fb2722342e0756bc7a3de00e8977d0e7e00f",
-  "assinatura": "pHZZf71TtzWpcag3oaDvXcWvdUzDJzc5mgYdeExSCGOnE691g0J7hiaip2LJfnocyu/WYlTO3iePJsTXr5YqCw==",
-  "publicadoEm": "2026-12-03T03:27:21.582Z"
+  "versao": "0.32.2",
+  "pacote": "pacotes/es-nfse-0.32.2.zip",
+  "sha256": "6614318f94d1a8b023cab210ecc525019b497847987a354f9d17047a705dee63",
+  "assinatura": "d6WPMVEOULobjjBbI2Xud1wKHziwzKteP/NZv9djFBFPRNwH718IfrNAh7BCzzGa4h0iOVMp/ar1oDRl0+3cCg==",
+  "publicadoEm": "2026-12-03T03:44:11.289Z"
 }
