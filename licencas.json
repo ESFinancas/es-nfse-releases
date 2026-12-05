@@ -1,7 +1,7 @@
 {
   "conteudo": {
     "versao": 1,
-    "emitidoEm": "2026-12-03T19:59:06.448Z",
+    "emitidoEm": "2026-12-05T03:20:26.699Z",
     "contato": {
       "whatsapp": "5583987351040",
       "email": "evertonsousacontabilidade@gmail.com",
@@ -9,8 +9,7 @@
     },
     "cnpjs": {
       "16ec22102d131915479a3fe86c22b9d3b49bf5405c11bbbac2cd6085c292e4f2": {
-        "ate": "2026-12-31",
-        "teste": true
+        "ate": "2030-12-31"
       },
       "f74e5eb45d2c0a586b292fc6a974c54154598e76fe6d5c1a0f05d824237940f3": {
         "ate": "2030-12-31",
@@ -27,7 +26,7 @@
         "ate": "2027-11-26"
       },
       "3bb62f84624fb6c1a062b2500bbd5da0fdecdc5cbf80464df7a6d126af5f06f2": {
-        "ate": "2026-12-03",
+        "ate": "2026-12-31",
         "teste": true,
         "perfil": "contador",
         "limite": 5
@@ -37,5 +36,5 @@
       }
     }
   },
-  "assinatura": "w7HQFL7VMadQjKwMywOd2vSC38X9oCKFEBQygRfrw9QTVd2iO6V4ajpJ0RJySLijyCF2R5+cc50nVzqFqBaKDQ=="
+  "assinatura": "53FrY1RHue+zXfHy17bCNISEOTSfbq6Coj8f5b1hVQkTswiL7s7iQlOddk/d2SmS4QRXuTNLcnxB5iR3gfFhBw=="
 }
